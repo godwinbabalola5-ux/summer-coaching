@@ -1,0 +1,592 @@
+.dashboard-header {
+    min-height: 72px;
+    padding: 0 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #fff;
+    border-bottom: 1px solid #e8e8e8;
+}
+
+.dashboard-logo {
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 1.1rem;
+}
+
+.dashboard-logo span {
+    font-weight: 400;
+}
+
+.student-nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.student-name {
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.profile-link {
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.85rem;
+}
+
+.logout-btn {
+    border: 1px solid #ddd;
+    background: #fff;
+    padding: 9px 14px;
+    border-radius: 9px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.dashboard-container {
+    width: min(1200px, 92%);
+    margin: auto;
+    padding: 50px 0 80px;
+}
+
+.welcome-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 30px;
+}
+
+.dashboard-label,
+.small-label {
+    display: block;
+    font-size: 0.7rem;
+    letter-spacing: 1.3px;
+    font-weight: 800;
+    color: #999;
+}
+
+.welcome-section h1 {
+    font-size: clamp(2.2rem, 5vw, 4rem);
+    margin: 12px 0;
+    letter-spacing: -2px;
+}
+
+.welcome-section p {
+    color: #777;
+    line-height: 1.6;
+}
+
+.week-badge {
+    padding: 10px 15px;
+    background: #111;
+    color: #fff;
+    border-radius: 50px;
+    font-size: 0.75rem;
+    font-weight: 800;
+}
+
+.today-card {
+    background: #111;
+    color: #fff;
+    border-radius: 22px;
+    padding: 35px;
+    margin-bottom: 20px;
+}
+
+.today-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.today-heading h2 {
+    font-size: 2rem;
+    margin: 10px 0 4px;
+}
+
+.today-heading p {
+    color: #bbb;
+}
+
+.today-icon {
+    width: 65px;
+    height: 65px;
+    display: grid;
+    place-items: center;
+    border-radius: 18px;
+    background: rgba(255,255,255,0.1);
+    font-size: 1.8rem;
+}
+
+.today-footer {
+    margin-top: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.today-footer > div {
+    width: 45%;
+    color: #aaa;
+    font-size: 0.8rem;
+}
+
+.mini-progress {
+    height: 7px;
+    background: #333;
+    border-radius: 20px;
+    margin-top: 10px;
+    overflow: hidden;
+}
+
+.mini-progress div {
+    width: 8%;
+    height: 100%;
+    background: #fff;
+}
+
+.continue-btn {
+    text-decoration: none;
+    padding: 13px 20px;
+    background: #fff;
+    color: #111;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 0.85rem;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.stat-card {
+    padding: 22px;
+    background: #fff;
+    border: 1px solid #e6e6e6;
+    border-radius: 17px;
+}
+
+.stat-icon {
+    display: block;
+    margin-bottom: 15px;
+}
+
+.stat-card strong {
+    display: block;
+    font-size: 1.4rem;
+}
+
+.stat-card p {
+    color: #888;
+    font-size: 0.8rem;
+    margin-top: 5px;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 1.3fr 0.7fr;
+    gap: 20px;
+}
+
+.dashboard-card {
+    padding: 28px;
+    background: #fff;
+    border: 1px solid #e6e6e6;
+    border-radius: 20px;
+}
+
+.card-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.card-title h2 {
+    margin-top: 8px;
+    font-size: 1.35rem;
+}
+
+.card-title a {
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.schedule-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.schedule-item {
+    display: grid;
+    grid-template-columns: 55px 1fr auto;
+    align-items: center;
+    gap: 15px;
+    padding: 17px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.schedule-item:last-child {
+    border-bottom: none;
+}
+
+.schedule-item.active {
+    padding-left: 12px;
+    padding-right: 12px;
+    border-radius: 12px;
+    background: #f3f3f1;
+}
+
+.day {
+    text-align: center;
+}
+
+.day strong {
+    display: block;
+    font-size: 0.65rem;
+    color: #999;
+}
+
+.day span {
+    font-size: 1.1rem;
+    font-weight: 800;
+}
+
+.schedule-subject {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.schedule-subject span {
+    font-size: 0.78rem;
+    color: #888;
+}
+
+.status {
+    font-size: 0.7rem;
+    font-weight: 700;
+}
+
+.status.upcoming {
+    color: #999;
+}
+
+.status.assessment {
+    color: #111;
+}
+
+.subject-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.subject-item {
+    display: grid;
+    grid-template-columns: 42px 1fr auto;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 0;
+    text-decoration: none;
+    border-bottom: 1px solid #eee;
+}
+
+.subject-item:last-child {
+    border-bottom: none;
+}
+
+.subject-icon {
+    width: 42px;
+    height: 42px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    background: #f2f2f0;
+    font-weight: 800;
+}
+
+.subject-item div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.subject-item div span {
+    font-size: 0.75rem;
+    color: #888;
+}
+
+.motivation {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-top: 20px;
+    padding: 28px;
+    background: #efefed;
+    border-radius: 20px;
+}
+
+.motivation-icon {
+    font-size: 2rem;
+}
+
+.motivation h2 {
+    margin: 7px 0;
+    font-size: 1.2rem;
+}
+
+.motivation p {
+    color: #777;
+    font-size: 0.85rem;
+}/* =========================================
+   SUBJECTS PAGE
+========================================= */
+
+.subjects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 45px;
+}
+
+.subject-card {
+    position: relative;
+    min-height: 220px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    padding: 32px;
+
+    background: #ffffff;
+    border: 1px solid #eeeeee;
+    border-radius: 22px;
+
+    text-decoration: none;
+    color: #111111;
+
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.05);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        border-color 0.25s ease;
+}
+
+.subject-card:hover {
+    transform: translateY(-5px);
+
+    border-color: #dddddd;
+
+    box-shadow:
+        0 20px 45px rgba(0, 0, 0, 0.09);
+}
+
+.subject-card-icon {
+    width: 52px;
+    height: 52px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 15px;
+
+    font-size: 1.4rem;
+    font-weight: 800;
+
+    margin-bottom: 28px;
+}
+
+.subject-card-icon.math {
+    background: #f1f1f1;
+    color: #111111;
+}
+
+.subject-card-icon.biology {
+    background: #f1f1f1;
+    color: #111111;
+}
+
+.subject-card-icon.physics {
+    background: #f1f1f1;
+    color: #111111;
+}
+
+.subject-card-icon.chemistry {
+    background: #f1f1f1;
+    color: #111111;
+}
+
+.subject-card-content {
+    flex: 1;
+}
+
+.subject-card-content .small-label {
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-size: 0.68rem;
+    letter-spacing: 1.5px;
+    font-weight: 800;
+
+    color: #999999;
+}
+
+.subject-card-content h2 {
+    margin: 0 0 8px;
+
+    font-size: 1.55rem;
+    line-height: 1.2;
+
+    color: #111111;
+}
+
+.subject-card-content p {
+    margin: 0;
+
+    color: #777777;
+
+    font-size: 0.9rem;
+}
+
+.subject-card-arrow {
+    position: absolute;
+
+    right: 28px;
+    bottom: 28px;
+
+    width: 40px;
+    height: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid #eeeeee;
+    border-radius: 50%;
+
+    font-size: 1.1rem;
+
+    color: #111111;
+
+    transition:
+        transform 0.25s ease,
+        background 0.25s ease;
+}
+
+.subject-card:hover .subject-card-arrow {
+    transform: translateX(4px);
+
+    background: #111111;
+    color: #ffffff;
+}
+
+
+/* =========================================
+   SUBJECTS RESPONSIVE
+========================================= */
+
+@media (max-width: 700px) {
+
+    .subjects-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+
+        margin-top: 30px;
+    }
+
+    .subject-card {
+        min-height: 190px;
+
+        padding: 25px;
+    }
+
+    .subject-card-content h2 {
+        font-size: 1.35rem;
+    }
+
+}/* ========================================
+   ASSESSMENT DASHBOARD
+======================================== */
+
+.assessment-dashboard-card {
+    margin-top: 25px;
+}
+
+
+.assessment-dashboard-result {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 10px 0;
+}
+
+
+.assessment-score-box {
+    width: 90px;
+    height: 90px;
+    border-radius: 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(0, 0, 0, 0.05);
+
+    flex-shrink: 0;
+}
+
+
+.assessment-score-box strong {
+    font-size: 30px;
+}
+
+
+.assessment-score-box span {
+    font-size: 16px;
+    opacity: 0.6;
+    margin-top: 12px;
+}
+
+
+.assessment-result-info h3 {
+    margin: 0 0 8px;
+}
+
+
+.assessment-result-info p {
+    margin: 0 0 8px;
+}
+
+
+.assessment-date {
+    font-size: 13px;
+    opacity: 0.6;
+}
+
+
+.assessment-dashboard-empty {
+    padding: 10px 0;
+}
+
+
+.assessment-dashboard-empty p {
+    margin-bottom: 18px;
+}
+
+
+@media (max-width: 600px) {
+
+    .assessment-dashboard-result {
+        align-items: flex-start;
+    }
+
+}

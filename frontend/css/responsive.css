@@ -1,0 +1,125 @@
+@media (max-width: 850px) {
+
+    .landing {
+        grid-template-columns: 1fr;
+        gap: 45px;
+        padding: 50px 0;
+    }
+
+    .landing-content h1 {
+        letter-spacing: -2px;
+    }
+
+    .register-card {
+        max-width: 600px;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .main-header {
+        padding: 0 5%;
+    }
+
+    .login-link {
+        font-size: 0.75rem;
+    }
+
+    .landing {
+        width: 92%;
+    }
+
+    .landing-content h1 {
+        font-size: 3rem;
+    }
+
+    .landing-actions {
+        flex-direction: column;
+    }
+
+    .primary-btn,
+    .secondary-btn {
+        text-align: center;
+    }
+
+    .feature-row {
+        gap: 20px;
+        justify-content: space-between;
+    }
+
+    .register-card {
+        padding: 25px 20px;
+    }
+}@media (max-width: 900px) {
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .dashboard-header {
+        padding: 12px 5%;
+    }
+
+    .student-name {
+        display: none;
+    }
+
+    .dashboard-container {
+        width: 94%;
+        padding-top: 30px;
+    }
+
+    .welcome-section {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .welcome-section h1 {
+        font-size: 2.5rem;
+    }
+
+    .today-card {
+        padding: 25px 20px;
+    }
+
+    .today-footer {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .today-footer > div {
+        width: 100%;
+    }
+
+    .continue-btn {
+        text-align: center;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .dashboard-card {
+        padding: 20px 16px;
+    }
+
+    .schedule-item {
+        grid-template-columns: 45px 1fr;
+    }
+
+    .schedule-item .status {
+        display: none;
+    }
+
+    .motivation {
+        align-items: flex-start;
+    }
+}

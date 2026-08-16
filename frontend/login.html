@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | Summer Coaching</title>
+
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/auth.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+
+        <a href="index.html" class="logo">
+            🎓 Summer<span>Coaching</span>
+        </a>
+
+        <a href="index.html" class="login-link">
+            ← Back to Home
+        </a>
+
+    </header>
+
+
+    <main class="login-page">
+
+        <section class="login-card">
+
+            <div class="login-heading">
+
+                <span>WELCOME BACK</span>
+
+                <h1>Ready to learn?</h1>
+
+                <p>
+                    Login to continue your Summer Coaching journey.
+                </p>
+
+            </div>
+
+
+            <form id="loginForm">
+
+                <label for="loginEmail">
+                    Email address
+                </label>
+
+                <input
+                    type="email"
+                    id="loginEmail"
+                    placeholder="Enter your email"
+                    required
+                >
+
+
+                <label for="loginPassword">
+                    Password
+                </label>
+
+                <input
+                    type="password"
+                    id="loginPassword"
+                    placeholder="Enter your password"
+                    required
+                >
+
+
+                <button type="submit" class="register-btn">
+                    Login to My Account
+                </button>
+
+                <p id="loginMessage" class="form-message"></p>
+
+            </form>
+
+
+            <p class="login-bottom">
+                Don't have an account?
+                <a href="index.html#register">Create one</a>
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <script src="js/auth.js"></script>
+
+</body>
+</html>

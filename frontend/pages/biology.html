@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Biology | Summer Coaching</title>
+
+    <link
+        rel="stylesheet"
+        href="../css/global.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="../css/dashboard.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="../css/responsive.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<!-- HEADER -->
+
+<header class="dashboard-header">
+
+    <a
+        href="dashboard.html"
+        class="dashboard-logo"
+    >
+        🎓 Summer<span>Coaching</span>
+    </a>
+
+
+    <div class="student-nav">
+
+        <span
+            class="student-name"
+            id="studentName"
+        >
+            Hi 👋
+        </span>
+
+        <a
+            href="profile.html"
+            class="profile-link"
+        >
+            Profile
+        </a>
+
+        <button
+            id="logoutBtn"
+            class="logout-btn"
+        >
+            Logout
+        </button>
+
+    </div>
+
+</header>
+
+
+
+<!-- MAIN -->
+
+<main class="dashboard-container">
+
+
+    <!-- PAGE INTRO -->
+
+    <section class="welcome-section">
+
+        <div>
+
+            <span class="dashboard-label">
+                BIOLOGY
+            </span>
+
+            <h1>
+                Course Outline 🧬
+            </h1>
+
+            <p>
+                Explore each Biology topic step by step
+                and prepare for your examinations.
+            </p>
+
+        </div>
+
+
+        <a
+            href="subjects.html"
+            class="back-link"
+        >
+            ← Subjects
+        </a>
+
+    </section>
+
+
+
+    <!-- COURSE SUMMARY -->
+
+    <section class="today-card">
+
+        <div class="today-heading">
+
+            <div>
+
+                <span class="small-label">
+                    YOUR COURSE
+                </span>
+
+                <h2>
+                    Biology
+                </h2>
+
+                <p id="courseDescription">
+                    Senior Secondary Biology and JAMB preparation
+                </p>
+
+            </div>
+
+
+            <div class="today-icon">
+                🧬
+            </div>
+
+        </div>
+
+
+        <div class="today-footer">
+
+            <div>
+
+                <span id="progressLabel">
+                    1 of 12 topics completed
+                </span>
+
+
+                <div class="mini-progress">
+
+                    <div
+                        id="courseProgress"
+                        style="width: 0%;"
+                    ></div>
+
+                </div>
+
+            </div>
+
+
+            <span id="progressPercentage">
+                8%
+            </span>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- COURSE OUTLINE -->
+
+    <section class="dashboard-card">
+
+        <div class="card-title">
+
+            <div>
+
+                <span class="small-label">
+                    COURSE OUTLINE
+                </span>
+
+                <h2 id="topicCount">
+                    12 Topics
+                </h2>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- LOADING -->
+
+        <div
+            id="outlineLoading"
+            style="
+                padding: 50px 20px;
+                text-align: center;
+                color: #777;
+            "
+        >
+
+            Loading Biology course outline...
+
+        </div>
+
+
+
+        <!-- ERROR -->
+
+        <div
+            id="outlineError"
+            hidden
+            style="
+                padding: 50px 20px;
+                text-align: center;
+                color: #777;
+            "
+        >
+
+            <h3>
+                Unable to load the course outline.
+            </h3>
+
+            <p id="errorMessage">
+                Please try again.
+            </p>
+
+        </div>
+
+
+
+        <!-- DYNAMIC TOPICS -->
+
+        <div
+            id="courseOutline"
+            class="schedule-list"
+        ></div>
+
+    </section>
+
+
+</main>
+
+
+
+<!-- JAVASCRIPT -->
+
+<script src="../js/biology.js"></script>
+
+
+</body>
+
+</html>

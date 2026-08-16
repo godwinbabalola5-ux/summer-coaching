@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Dashboard | Summer Coaching</title>
+
+    <link
+        rel="stylesheet"
+        href="../css/global.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="../css/dashboard.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="../css/responsive.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<!-- ================================
+     NAVBAR
+================================ -->
+
+<header class="dashboard-header">
+
+    <a
+        href="dashboard.html"
+        class="dashboard-logo"
+    >
+        🎓 Summer<span>Coaching</span>
+    </a>
+
+
+    <div class="student-nav">
+
+        <span
+            class="student-name"
+            id="studentName"
+        >
+            Hi 👋
+        </span>
+
+
+        <a
+            href="profile.html"
+            class="profile-link"
+        >
+            Profile
+        </a>
+
+
+        <button
+            id="logoutBtn"
+            class="logout-btn"
+        >
+            Logout
+        </button>
+
+    </div>
+
+</header>
+
+
+
+<!-- ================================
+     MAIN DASHBOARD
+================================ -->
+
+<main class="dashboard-container">
+
+
+    <!-- ================================
+         WELCOME
+    ================================= -->
+
+    <section class="welcome-section">
+
+        <div>
+
+            <span class="dashboard-label">
+                YOUR LEARNING SPACE
+            </span>
+
+
+            <h1 id="welcomeMessage">
+                Welcome back 👋
+            </h1>
+
+
+            <p>
+                Stay consistent, complete today's lesson
+                and keep moving toward your goals.
+            </p>
+
+        </div>
+
+
+        <div
+            class="week-badge"
+            id="weekBadge"
+        >
+            WEEK 01
+        </div>
+
+    </section>
+
+
+
+    <!-- ================================
+         TODAY'S LESSON
+    ================================= -->
+
+    <section
+        class="today-card"
+        id="todayLessonCard"
+    >
+
+        <div class="today-heading">
+
+            <div>
+
+                <span class="small-label">
+                    TODAY'S LESSON
+                </span>
+
+
+                <h2 id="todaySubject">
+                    Loading...
+                </h2>
+
+
+                <p id="todayLessonTitle">
+                    Loading today's lesson...
+                </p>
+
+            </div>
+
+
+            <div class="today-icon">
+                📚
+            </div>
+
+        </div>
+
+
+        <div class="today-footer">
+
+            <div>
+
+                <span id="todayLessonProgress">
+                    Loading...
+                </span>
+
+
+                <div class="mini-progress">
+
+                    <div
+                        id="todayProgressBar"
+                        style="width: 0%;"
+                    ></div>
+
+                </div>
+
+            </div>
+
+
+            <a
+                href="#"
+                id="todayContinueBtn"
+                class="continue-btn"
+            >
+                Continue Lesson →
+            </a>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================================
+         NO LESSON TODAY
+    ================================= -->
+
+    <section
+        class="today-card"
+        id="noLessonCard"
+        style="display:none;"
+    >
+
+        <div class="today-heading">
+
+            <div>
+
+                <span class="small-label">
+                    TODAY
+                </span>
+
+
+                <h2>
+                    No Lesson Today 🎉
+                </h2>
+
+
+                <p>
+                    There is no scheduled lesson today.
+                    Take some time to review your previous lessons.
+                </p>
+
+            </div>
+
+
+            <div class="today-icon">
+                🌟
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================================
+         STATS
+    ================================= -->
+
+    <section class="stats-grid">
+
+
+        <div class="stat-card">
+
+            <span class="stat-icon">
+                📚
+            </span>
+
+
+            <strong id="completedLessons">
+                0
+            </strong>
+
+
+            <p>
+                Lessons Completed
+            </p>
+
+        </div>
+
+
+
+        <div class="stat-card">
+
+            <span class="stat-icon">
+                📊
+            </span>
+
+
+            <strong id="overallProgress">
+                0%
+            </strong>
+
+
+            <p>
+                Overall Progress
+            </p>
+
+        </div>
+
+
+
+        <div class="stat-card">
+
+            <span class="stat-icon">
+                📝
+            </span>
+
+
+            <strong id="nextAssessmentDay">
+                Friday
+            </strong>
+
+
+            <p>
+                Next Assessment
+            </p>
+
+        </div>
+
+
+
+        <div class="stat-card">
+
+            <span class="stat-icon">
+                🔥
+            </span>
+
+
+            <strong id="learningStreak">
+                0 Days
+            </strong>
+
+
+            <p>
+                Learning Streak
+            </p>
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- ================================
+         MAIN GRID
+    ================================= -->
+
+    <section class="dashboard-grid">
+
+
+        <!-- ================================
+             WEEKLY TIMETABLE
+        ================================= -->
+
+        <div class="dashboard-card timetable-card">
+
+            <div class="card-title">
+
+                <div>
+
+                    <span class="small-label">
+                        THIS WEEK
+                    </span>
+
+
+                    <h2>
+                        Weekly Timetable
+                    </h2>
+
+                </div>
+
+
+                <a href="timetable.html">
+                    View all
+                </a>
+
+            </div>
+
+
+            <div
+                class="schedule-list"
+                id="scheduleList"
+            >
+
+                <p>
+                    Loading timetable...
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ================================
+             SUBJECTS
+        ================================= -->
+
+        <div class="dashboard-card subjects-card">
+
+            <div class="card-title">
+
+                <div>
+
+                    <span class="small-label">
+                        YOUR SUBJECTS
+                    </span>
+
+
+                    <h2>
+                        Keep Learning
+                    </h2>
+
+                </div>
+
+
+                <a href="subjects.html">
+                    View all
+                </a>
+
+            </div>
+
+
+            <div class="subject-list">
+
+
+                <!-- MATHEMATICS -->
+
+                <a
+                    href="mathematics.html"
+                    class="subject-item"
+                >
+
+                    <span class="subject-icon math">
+                        ∑
+                    </span>
+
+
+                    <div>
+
+                        <strong>
+                            Mathematics
+                        </strong>
+
+
+                        <span id="mathematicsProgress">
+                            0 / 12 topics
+                        </span>
+
+                    </div>
+
+
+                    <span>
+                        →
+                    </span>
+
+                </a>
+
+
+
+                <!-- BIOLOGY -->
+
+                <a
+                    href="biology.html"
+                    class="subject-item"
+                >
+
+                    <span class="subject-icon biology">
+                        🧬
+                    </span>
+
+
+                    <div>
+
+                        <strong>
+                            Biology
+                        </strong>
+
+
+                        <span id="biologyProgress">
+                            0 / 12 topics
+                        </span>
+
+                    </div>
+
+
+                    <span>
+                        →
+                    </span>
+
+                </a>
+
+
+
+                <!-- PHYSICS -->
+
+                <a
+                    href="subjects.html"
+                    class="subject-item"
+                >
+
+                    <span class="subject-icon physics">
+                        ⚡
+                    </span>
+
+
+                    <div>
+
+                        <strong>
+                            Physics
+                        </strong>
+
+
+                        <span id="physicsProgress">
+                            0 / 12 topics
+                        </span>
+
+                    </div>
+
+
+                    <span>
+                        →
+                    </span>
+
+                </a>
+
+
+
+                <!-- CHEMISTRY -->
+
+                <a
+                    href="subjects.html"
+                    class="subject-item"
+                >
+
+                    <span class="subject-icon chemistry">
+                        ⚗️
+                    </span>
+
+
+                    <div>
+
+                        <strong>
+                            Chemistry
+                        </strong>
+
+
+                        <span id="chemistryProgress">
+                            0 / 12 topics
+                        </span>
+
+                    </div>
+
+
+                    <span>
+                        →
+                    </span>
+
+                </a>
+
+
+            </div>
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- ================================
+         MOTIVATION
+    ================================= -->
+
+    <section class="motivation">
+
+        <div class="motivation-icon">
+            ✨
+        </div>
+
+
+        <div>
+
+            <span class="small-label">
+                KEEP GOING
+            </span>
+
+
+            <h2>
+                Small progress every day becomes big progress.
+            </h2>
+
+
+            <p>
+                Complete today's lesson before the day ends.
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================================
+         WEEKLY ASSESSMENT
+    ================================= -->
+
+    <section
+        id="assessmentDashboardCard"
+        class="dashboard-card assessment-dashboard-card"
+    >
+
+        <div class="card-title">
+
+            <div>
+
+                <span
+                    class="small-label"
+                    id="assessmentWeekLabel"
+                >
+                    WEEK 01
+                </span>
+
+
+                <h2>
+                    Weekly Assessment 📝
+                </h2>
+
+            </div>
+
+
+            <span
+    id="dashboardAssessmentStatus"
+    class="status upcoming"
+>
+    🔒 Locked
+</span>
+
+        </div>
+
+
+       <div id="assessmentDashboardContent">
+
+    <p>
+        Your weekly assessment will be available on Friday.
+    </p>
+
+</div>
+
+    </section>
+
+
+</main>
+
+
+
+<script src="../js/dashboard.js"></script>
+
+</body>
+
+</html>

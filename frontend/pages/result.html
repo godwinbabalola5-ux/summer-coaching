@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Assessment Result | Summer Coaching</title>
+
+    <link
+        rel="stylesheet"
+        href="../css/global.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="../css/dashboard.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="../css/responsive.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="../css/assessment.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- HEADER -->
+
+    <header class="dashboard-header">
+
+        <a
+            href="dashboard.html"
+            class="dashboard-logo"
+        >
+            🎓 Summer<span>Coaching</span>
+        </a>
+
+
+        <div class="student-nav">
+
+            <span
+                class="student-name"
+                id="studentName"
+            >
+                Hi 👋
+            </span>
+
+
+            <a
+                href="profile.html"
+                class="profile-link"
+            >
+                Profile
+            </a>
+
+
+            <button
+                id="logoutBtn"
+                class="logout-btn"
+            >
+                Logout
+            </button>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- MAIN -->
+
+    <main class="assessment-container">
+
+
+        <!-- LOADING -->
+
+        <section
+            id="resultLoading"
+            class="result-area"
+        >
+
+            <div class="result-icon">
+                ⏳
+            </div>
+
+            <span class="dashboard-label">
+                ASSESSMENT RESULT
+            </span>
+
+            <h1>
+                Loading Result...
+            </h1>
+
+            <p>
+                Please wait while we load your assessment result.
+            </p>
+
+        </section>
+
+
+
+        <!-- RESULT -->
+
+        <section
+            id="resultArea"
+            class="result-area"
+            hidden
+        >
+
+            <div class="result-icon">
+                🎉
+            </div>
+
+
+            <span class="dashboard-label">
+                ASSESSMENT COMPLETE
+            </span>
+
+
+            <h1 id="assessmentTitle">
+                Week 1 Assessment
+            </h1>
+
+
+            <p class="result-subtitle">
+                Your assessment has been successfully completed.
+            </p>
+
+
+
+            <!-- SCORE -->
+
+            <div
+                id="resultScore"
+                class="result-score"
+            >
+                0 / 50
+            </div>
+
+
+            <p id="resultMessage" class="result-message">
+                Well done for completing your assessment.
+            </p>
+
+
+
+            <!-- RESULT DETAILS -->
+
+            <div class="result-details">
+
+
+                <div class="result-detail">
+
+                    <span>
+                        Correct Answers
+                    </span>
+
+                    <strong id="resultCorrect">
+                        0
+                    </strong>
+
+                </div>
+
+
+
+                <div class="result-detail">
+
+                    <span>
+                        Incorrect Answers
+                    </span>
+
+                    <strong id="resultIncorrect">
+                        0
+                    </strong>
+
+                </div>
+
+
+
+                <div class="result-detail">
+
+                    <span>
+                        Unanswered
+                    </span>
+
+                    <strong id="resultUnanswered">
+                        0
+                    </strong>
+
+                </div>
+
+
+
+                <div class="result-detail">
+
+                    <span>
+                        Percentage
+                    </span>
+
+                    <strong id="resultPercentage">
+                        0%
+                    </strong>
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- ATTEMPT INFORMATION -->
+
+            <div class="result-status">
+
+
+                <span class="result-status-icon">
+                    ✓
+                </span>
+
+
+                <div>
+
+                    <strong>
+                        Assessment Completed
+                    </strong>
+
+                    <span id="resultAttemptStatus">
+                        Attempt completed successfully.
+                    </span>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- SUBMISSION DATE -->
+
+            <div class="result-submission">
+
+                <span>
+                    Submitted
+                </span>
+
+                <strong id="resultSubmitted">
+                    —
+                </strong>
+
+            </div>
+
+
+
+            <!-- ACTIONS -->
+
+            <div class="result-actions">
+
+                <a
+                    href="dashboard.html"
+                    class="continue-btn"
+                >
+                    ← Return to Dashboard
+                </a>
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- ERROR -->
+
+        <section
+            id="resultError"
+            class="result-area"
+            hidden
+        >
+
+            <div class="result-icon">
+                ⚠️
+            </div>
+
+
+            <span class="dashboard-label">
+                RESULT
+            </span>
+
+
+            <h1>
+                Unable to Load Result
+            </h1>
+
+
+            <p id="resultErrorMessage">
+                Something went wrong while loading your result.
+            </p>
+
+
+            <a
+                href="dashboard.html"
+                class="continue-btn"
+            >
+                ← Return to Dashboard
+            </a>
+
+        </section>
+
+
+    </main>
+
+
+
+    <script src="../js/dashboard.js"></script>
+
+    <script src="../js/result.js"></script>
+
+
+</body>
+
+</html>

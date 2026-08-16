@@ -1,0 +1,244 @@
+.main-header {
+    min-height: 75px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #fff;
+    border-bottom: 1px solid #e8e8e8;
+}
+
+.logo {
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: 800;
+}
+
+.logo span {
+    font-weight: 400;
+}
+
+.login-link {
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.landing {
+    width: min(1200px, 90%);
+    margin: auto;
+    min-height: calc(100vh - 75px);
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 80px;
+    align-items: center;
+    padding: 70px 0;
+}
+
+.eyebrow {
+    display: inline-block;
+    padding: 8px 13px;
+    border-radius: 50px;
+    background: #ededeb;
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.landing-content h1 {
+    max-width: 700px;
+    font-size: clamp(3rem, 6vw, 5.5rem);
+    line-height: 0.98;
+    margin: 25px 0;
+    letter-spacing: -4px;
+}
+
+.landing-content h1 span {
+    display: block;
+    color: #777;
+}
+
+.landing-content > p {
+    max-width: 600px;
+    color: #555;
+    line-height: 1.8;
+    font-size: 1.05rem;
+}
+
+.landing-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.primary-btn,
+.secondary-btn {
+    padding: 15px 23px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.primary-btn {
+    background: #111;
+    color: #fff;
+}
+
+.secondary-btn {
+    border: 1px solid #ddd;
+    background: #fff;
+}
+
+.feature-row {
+    display: flex;
+    gap: 45px;
+    margin-top: 55px;
+}
+
+.feature-row div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.feature-row strong {
+    font-size: 1.3rem;
+}
+
+.feature-row span {
+    color: #777;
+    font-size: 0.8rem;
+}
+
+.register-card {
+    background: #fff;
+    border: 1px solid #e5e5e5;
+    border-radius: 24px;
+    padding: 35px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.06);
+}
+
+.card-heading span {
+    color: #999;
+    font-size: 0.75rem;
+    font-weight: 800;
+}
+
+.card-heading h2 {
+    font-size: 1.8rem;
+    margin: 8px 0;
+}
+
+.card-heading p {
+    color: #777;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.register-card form {
+    display: flex;
+    flex-direction: column;
+}
+
+.register-card label {
+    margin: 15px 0 7px;
+    font-size: 0.82rem;
+    font-weight: 700;
+}
+
+.register-card input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    outline: none;
+}
+
+.register-card input:focus {
+    border-color: #111;
+}
+
+.register-btn {
+    margin-top: 25px;
+    padding: 15px;
+    border: none;
+    border-radius: 11px;
+    background: #111;
+    color: #fff;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.form-message {
+    margin-top: 12px;
+    font-size: 0.85rem;
+    text-align: center;
+}
+
+.login-bottom {
+    text-align: center;
+    margin-top: 20px;
+    color: #777;
+    font-size: 0.85rem;
+}
+
+.login-bottom a {
+    color: #111;
+    font-weight: 700;
+}.login-page {
+    min-height: calc(100vh - 75px);
+    display: grid;
+    place-items: center;
+    padding: 50px 20px;
+}
+
+.login-card {
+    width: min(450px, 100%);
+    padding: 40px;
+    background: #fff;
+    border: 1px solid #e5e5e5;
+    border-radius: 24px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.06);
+}
+
+.login-heading span {
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    color: #999;
+}
+
+.login-heading h1 {
+    font-size: 2.4rem;
+    margin: 10px 0;
+    letter-spacing: -1px;
+}
+
+.login-heading p {
+    color: #777;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.login-card form {
+    display: flex;
+    flex-direction: column;
+}
+
+.login-card label {
+    margin: 15px 0 7px;
+    font-size: 0.82rem;
+    font-weight: 700;
+}
+
+.login-card input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    outline: none;
+}
+
+.login-card input:focus {
+    border-color: #111;
+}

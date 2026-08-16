@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Weekly Assessment | Summer Coaching</title>
+
+    <link
+        rel="stylesheet"
+        href="../css/global.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="../css/dashboard.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="../css/responsive.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="../css/assessment.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- HEADER -->
+
+    <header class="dashboard-header">
+
+        <a
+            href="dashboard.html"
+            class="dashboard-logo"
+        >
+            🎓 Summer<span>Coaching</span>
+        </a>
+
+
+        <div class="student-nav">
+
+            <span
+                class="student-name"
+                id="studentName"
+            >
+                Hi 👋
+            </span>
+
+
+            <a
+                href="profile.html"
+                class="profile-link"
+            >
+                Profile
+            </a>
+
+
+            <button
+                id="logoutBtn"
+                class="logout-btn"
+            >
+                Logout
+            </button>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- MAIN -->
+
+    <main class="assessment-container">
+
+
+        <!-- INTRO -->
+
+        <section
+            class="assessment-intro"
+            id="assessmentIntro"
+        >
+
+            <span class="dashboard-label">
+                WEEK 01 ASSESSMENT
+            </span>
+
+
+            <h1>
+                Weekly Assessment 📝
+            </h1>
+
+
+            <p>
+                Test your understanding of this week's
+                Mathematics, Biology, Physics and Chemistry lessons.
+            </p>
+
+
+            <div class="assessment-info">
+
+                <div>
+                    <strong>
+                        50
+                    </strong>
+
+                    <span>
+                        Questions
+                    </span>
+                </div>
+
+
+                <div>
+                    <strong>
+                        15
+                    </strong>
+
+                    <span>
+                        Minutes
+                    </span>
+                </div>
+
+
+                <div>
+                    <strong>
+                        1
+                    </strong>
+
+                    <span>
+                        Attempt
+                    </span>
+                </div>
+
+            </div>
+
+
+            <button
+                id="startAssessmentBtn"
+                class="continue-btn"
+                type="button"
+            >
+                Start Assessment →
+            </button>
+
+        </section>
+
+
+
+        <!-- ASSESSMENT AREA -->
+
+        <section
+            id="assessmentArea"
+            class="assessment-area"
+            hidden
+        >
+
+
+            <!-- TOP BAR -->
+
+            <div class="assessment-topbar">
+
+                <div>
+
+                    <span class="small-label">
+                        QUESTION
+                    </span>
+
+                    <strong id="questionNumber">
+                        1 / 50
+                    </strong>
+
+                </div>
+
+
+                <div
+                    id="timer"
+                    class="assessment-timer"
+                >
+                    15:00
+                </div>
+
+            </div>
+
+
+
+            <!-- PROGRESS -->
+
+            <div class="assessment-progress">
+
+                <div
+                    id="assessmentProgress"
+                ></div>
+
+            </div>
+
+
+
+            <!-- QUESTION -->
+
+            <div class="question-card">
+
+                <span
+                    id="questionCategory"
+                    class="question-category"
+                >
+                    Mathematics
+                </span>
+
+
+                <h2 id="questionText">
+                    Loading question...
+                </h2>
+
+
+                <div
+                    id="optionsContainer"
+                    class="options-container"
+                ></div>
+
+            </div>
+
+
+
+            <!-- NAVIGATION -->
+
+            <div class="question-navigation">
+
+                <button
+                    id="previousBtn"
+                    class="secondary-btn"
+                    type="button"
+                    disabled
+                >
+                    ← Previous
+                </button>
+
+
+                <button
+                    id="nextBtn"
+                    class="continue-btn"
+                    type="button"
+                >
+                    Next →
+                </button>
+
+
+                <button
+                    id="submitBtn"
+                    class="submit-btn"
+                    type="button"
+                    hidden
+                >
+                    Submit Assessment
+                </button>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- RESULT -->
+
+<section
+    id="resultArea"
+    class="result-area"
+    hidden
+>
+
+    <div class="result-icon">
+        🎉
+    </div>
+
+    <span class="dashboard-label">
+        ASSESSMENT COMPLETE
+    </span>
+
+    <h1>
+        Assessment Completed!
+    </h1>
+
+    <p class="result-subtitle">
+        Week 1 Weekly Assessment
+    </p>
+
+
+    <!-- SCORE -->
+
+    <div
+        id="resultScore"
+        class="result-score"
+    >
+        0 / 50
+    </div>
+
+
+    <p id="resultMessage" class="result-message">
+        Well done for completing your assessment.
+    </p>
+
+
+    <!-- RESULT DETAILS -->
+
+    <div class="result-details">
+
+        <div class="result-detail">
+
+            <span>
+                Correct Answers
+            </span>
+
+            <strong id="resultCorrect">
+                0
+            </strong>
+
+        </div>
+
+
+        <div class="result-detail">
+
+            <span>
+                Total Questions
+            </span>
+
+            <strong id="resultTotal">
+                50
+            </strong>
+
+        </div>
+
+
+        <div class="result-detail">
+
+            <span>
+                Percentage
+            </span>
+
+            <strong id="resultPercentage">
+                0%
+            </strong>
+
+        </div>
+
+
+        <div class="result-detail">
+
+            <span>
+                Attempt
+            </span>
+
+            <strong>
+                1 / 1
+            </strong>
+
+        </div>
+
+    </div>
+
+
+    <!-- STATUS -->
+
+    <div class="result-status">
+
+        <span class="result-status-icon">
+            ✓
+        </span>
+
+        <div>
+
+            <strong>
+                Assessment Completed
+            </strong>
+
+            <span>
+                You have used your Week 1 attempt.
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <!-- ACTION -->
+
+    <a
+        href="dashboard.html"
+        class="continue-btn"
+    >
+        ← Return to Dashboard
+    </a>
+
+</section>
+
+
+
+        <!-- ERROR -->
+
+        <div
+            id="assessmentError"
+            class="assessment-error"
+            hidden
+        ></div>
+
+
+    </main>
+
+
+
+    <script src="../js/dashboard.js"></script>
+
+    <script src="../js/assessment.js"></script>
+
+
+</body>
+
+</html>
