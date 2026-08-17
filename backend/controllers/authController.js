@@ -66,9 +66,12 @@ const register = async (req, res) => {
         message: "Server error during registration.",
         error: error.message,
         code: error.code,
-        errno: error.errno,
-        sqlMessage: error.sqlMessage,
-        sqlState: error.sqlState
+        details: error.errors?.map(err => ({
+            code: err.code,
+            message: err.message,
+            address: err.address,
+            port: err.port
+        }))
     });
 }
 };
