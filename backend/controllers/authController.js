@@ -63,7 +63,8 @@ const register = async (req, res) => {
         console.error("Registration error:", error);
 
         res.status(500).json({
-            message: "Server error during registration."
+            message: "Server error during registration.",
+            error: error.message
         });
     }
 };
