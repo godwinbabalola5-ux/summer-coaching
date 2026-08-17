@@ -5,6 +5,12 @@ const db = require("../config/db");
 const register = async (req, res) => {
     try {
         const { fullName, email, password } = req.body;
+        console.log("🔎 REGISTER DB CONFIG:", {
+    host: process.env.DB_HOST,
+    port: process.env.DB_PORT,
+    user: process.env.DB_USER,
+    database: process.env.DB_NAME
+});
 
         if (!fullName || !email || !password) {
             return res.status(400).json({
